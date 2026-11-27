@@ -55,7 +55,7 @@
                                 <label class="radio">
                                     <input type="radio" name="version" value="master" />
                                     Development Snapshot
-                                    <a href="http://github.com/splitbrain/dokuwiki/tarball/master">(direct link)</a>
+                                    <a href="http://github.com/dokuwiki/dokuwiki/tarball/master">(direct link)</a>
                                     <span class="hint">
                                         <?php echo $TPL->version('master') ?>
                                     </span>
